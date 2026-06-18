@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+.venv/
+.vscode/
+
+# generated output — not source
+listings.png
+report.txt
